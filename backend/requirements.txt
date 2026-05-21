@@ -1,0 +1,7 @@
+anthropic==0.103.1
+django-cors-headers==4.9.0
+Django==5.2.14
+httpx==0.28.1
+pydantic==2.13.4
+pydantic-core==2.46.4
+python-dotenv==1.2.2

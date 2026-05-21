@@ -1,0 +1,40 @@
+Running 20 eval cases...
+
+ID           STATUS    DETAILS
+------------------------------------------------------------------------
+case_01      PASS    
+case_02      PASS    
+case_03      PASS    
+case_04      PASS    
+case_05      PASS    
+case_06      PASS    
+case_07      PASS    
+case_08      PASS    
+case_09      PASS    
+case_10      PASS    
+case_11      PASS    
+case_12      PASS    
+case_13      PASS    
+case_14      PASS    
+case_15      PASS    
+case_16      PASS    
+case_17      PASS    
+case_18      PASS    
+case_19      PASS    
+case_20      PASS    
+
+========================================================================
+TOTAL: 20/20 passed
+GLOBAL ACCURACY: 100.0%
+
+PER-FIELD ACCURACY:
+  generation                   6/6  (100%)
+  is_legendary                 3/3  (100%)
+  is_mythical                  2/2  (100%)
+  limit                        1/1  (100%)
+  max_base_stat_total          1/1  (100%)
+  max_height_m                 2/2  (100%)
+  max_weight_kg                1/1  (100%)
+  min_base_stat_total          2/2  (100%)
+  min_weight_kg                1/1  (100%)
+  types                        18/18  (100%)
