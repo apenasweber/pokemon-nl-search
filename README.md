@@ -200,15 +200,6 @@ larger set built from real query logs, including Portuguese inputs.
 - A/B testing of prompt variants to tune extraction accuracy.
 - A name-search fallback when the extracted facets come back empty.
 
-## Brief interpretation note
-
-The brief's example query is Magic: The Gathering (Elf, Green, Rare, mana < 3),
-but the target API is the PokeAPI. I read it as a request to map the
-faceted-search idea onto Pokemon equivalents: card type → Pokemon **type**,
-color/rarity → **generation** and **legendary/mythical** flags, mana cost →
-**base stat total / height / weight** ranges, plus **abilities** and a **name**
-substring. Worth flagging on the call.
-
 ## Stack and versions
 
 Python 3.11+, Django 5.2, Pydantic 2.13, anthropic SDK 0.103, httpx 0.28,
